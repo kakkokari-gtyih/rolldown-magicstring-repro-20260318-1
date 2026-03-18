@@ -1,0 +1,14 @@
+{
+  "name": "rolldown-magicstring-repro-20260318-1",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "packageManager": "pnpm@10.12.4",
+  "dependencies": {
+    "magic-string": "^0.30.21",
+    "rolldown": "1.0.0-rc.9"
+  }
+}
